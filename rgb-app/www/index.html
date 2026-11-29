@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0d14">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>RGB Controller</title>
+<style>
+:root{--c:#ff0078;--bg:#0b0d14;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.1);--tx:#eef1f8;--mut:#8b93a7}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+ padding:env(safe-area-inset-top) 0 40px;overflow-x:hidden}
+.glow{position:fixed;inset:-20% -20% auto -20%;height:70vh;background:radial-gradient(closest-side,var(--c),transparent 70%);opacity:.35;filter:blur(40px);transition:background .15s;pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;margin:6px 0 16px;gap:10px}
+h1{font-size:20px;margin:0;letter-spacing:.3px}
+h1 small{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#f55;margin-right:6px}
+.dot.ok{background:#3ddc84;box-shadow:0 0 8px #3ddc84}
+.pwr{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--tx);font-size:20px;cursor:pointer;backdrop-filter:blur(10px)}
+.pwr.on{background:var(--c);color:#000;box-shadow:0 0 22px var(--c)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;margin-bottom:14px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card h2{font-size:12px;text-transform:uppercase;letter-spacing:1.4px;color:var(--mut);margin:0 0 14px;font-weight:600}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+.tab{flex:1;padding:9px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px}
+.tab i{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.4)}
+.tab.act{color:var(--tx);background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)}
+.wheelbox{display:flex;justify-content:center}
+#wheel{width:min(300px,78vw);height:min(300px,78vw);touch-action:none;border-radius:50%;box-shadow:0 0 40px rgba(0,0,0,.5),0 0 30px var(--c)}
+.hex{text-align:center;margin-top:12px;font-variant-numeric:tabular-nums;color:var(--mut);font-size:13px}
+.hex b{color:var(--tx);font-size:16px;letter-spacing:1px}
+.sw{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+.sw button{width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.25);cursor:pointer;padding:0}
+.sw .add{background:transparent;color:var(--mut);font-size:18px}
+.row{display:flex;align-items:center;gap:12px;margin:14px 0 4px}
+.row label{width:96px;font-size:13px;color:var(--mut)}
+.row output{width:34px;text-align:right;font-size:13px;color:var(--mut)}
+input[type=range]{flex:1;-webkit-appearance:none;appearance:none;height:6px;border-radius:6px;background:rgba(255,255,255,.14);outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 0 12px var(--c);border:0}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:0}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mode{padding:14px 6px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--tx);cursor:pointer;text-align:center;font-size:12px}
+.mode span{display:block;font-size:24px;margin-bottom:4px}
+.mode.act{background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.05));border-color:var(--c);box-shadow:0 0 18px -4px var(--c)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;font-size:13px}
+.chip.act{color:#000;background:var(--c);border-color:var(--c)}
+.btn{padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.07);color:var(--tx);cursor:pointer;font-size:14px;flex:1;text-align:center}
+.btn.pri{background:var(--c);color:#000;border-color:var(--c);font-weight:600}
+.btns{display:flex;gap:10px;margin-top:6px}
+.meter{display:flex;gap:6px;height:46px;align-items:flex-end;margin:14px 0 4px}
+.meter div{flex:1;border-radius:6px 6px 2px 2px;background:rgba(255,255,255,.15);height:4%;transition:height .06s}
+.meter div:nth-child(1){background:#ff4d6d}.meter div:nth-child(2){background:#3ddc84}.meter div:nth-child(3){background:#4d9dff}
+.note{font-size:12px;color:var(--mut);margin-top:10px;min-height:16px}
+audio{width:100%;margin-top:12px;height:38px;display:none}
+.hide{display:none!important}
+.cbtn{padding:10px 16px;border-radius:999px;border:0;background:var(--c);color:#000;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 0 18px -2px var(--c);white-space:nowrap}
+.cbtn.off{background:rgba(255,255,255,.12);color:var(--tx);box-shadow:none}
+.lock{position:relative}
+.lock.dis>*:not(.ov){opacity:.35;pointer-events:none;filter:grayscale(.6)}
+.ov{display:none}
+.banner{background:rgba(255,80,80,.12);border:1px solid rgba(255,80,80,.4);color:#ffb3b3;border-radius:14px;padding:12px 14px;font-size:13px;margin-bottom:14px}
+.banner b{color:#fff}
+.zl{font-size:13px;color:var(--tx);font-weight:600;margin:14px 0 0}
+</style></head><body>
+<div class="glow"></div>
+<div class="wrap">
+ <header>
+  <h1>RGB Controller<small><span class="dot" id="dot"></span><span id="st">not connected</span></small></h1>
+  <button class="cbtn" id="conn">Connect</button>
+  <button class="pwr on" id="pwr" aria-label="Power">⏻</button>
+ </header>
+
+ <div class="banner hide" id="warn"></div>
+
+ <div id="app" class="lock dis">
+  <div class="card">
+   <h2>Colour</h2>
+   <div class="tabs">
+    <button class="tab act" id="t1"><i id="i1"></i>Colour 1</button>
+    <button class="tab" id="t2"><i id="i2"></i>Colour 2</button>
+   </div>
+   <div class="wheelbox"><canvas id="wheel"></canvas></div>
+   <div class="hex"><b id="hex">#FF0078</b> &nbsp; <span id="rgbt">255, 0, 120</span></div>
+   <div class="sw" id="sw"></div>
+   <div class="row"><label>Brightness</label><input type="range" id="bright" min="0" max="255"><output id="brightO"></output></div>
+  </div>
+
+  <div class="card">
+   <h2>Modes</h2>
+   <div class="modes" id="modes"></div>
+   <div class="row" id="speedRow"><label>Speed</label><input type="range" id="speed" min="1" max="100"><output id="speedO"></output></div>
+   <div class="note" id="modeNote"></div>
+  </div>
+
+  <div class="card" id="zoneCard">
+   <h2>Strip zones (2 halves)</h2>
+   <div class="chips" id="layouts"></div>
+   <div class="note" id="layNote"></div>
+  </div>
+
+  <div class="card" id="trimCard">
+   <h2>Match the two halves</h2>
+   <div class="note" style="margin:-4px 0 0">If a colour looks different on half A and half B, lower the channel that looks stronger on that half. 255 means no change. The controller remembers these.</div>
+   <div id="trims"></div>
+   <div class="btns"><button class="btn" id="trimReset">Reset trim</button></div>
+  </div>
+
+  <div class="card hide" id="audioCard">
+   <h2 id="audioTitle">Music reaction</h2>
+   <div class="chips" id="styles"></div>
+   <div class="row"><label>Sensitivity</label><input type="range" id="gain" min="1" max="100"><output id="gainO"></output></div>
+
+   <div id="phoneBox" class="hide">
+    <div class="meter" id="meter"><div></div><div></div><div></div></div>
+    <div class="btns">
+     <button class="btn pri" id="bSys">📱 Phone media (auto)</button>
+     <button class="btn" id="bMic">🎙 Mic</button>
+     <label class="btn" for="file">📁 Play song file(s)</label>
+    </div>
+    <input type="file" id="file" multiple accept="audio/*,video/*" class="hide">
+    <audio id="aud" controls></audio>
+    <div class="btns"><button class="btn" id="bStop">Stop analysing</button></div>
+    <div class="note" id="aNote">Keep this page open and the screen on while it reacts.</div>
+   </div>
+  </div>
+ </div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const SVC='6e400001-b5a3-f393-e0a9-e50e24dcca9e', CHR='6e400002-b5a3-f393-e0a9-e50e24dcca9e';
+const MODES=[["🎨","Static"],["🌈","Rainbow"],["🌬️","Breathe"],["⚡","Strobe"],["🔀","Fade A↔B"],["🔥","Flicker"],["🚨","Police"],["🌊","Wander"],["🎤","Mic Music"],["🎵","Phone Media"]];
+const STYLES=["Spectrum (R·G·B)","Pulse colour 1","Beat hue jump","Bass 1 / Treble 2"];
+const LAYOUTS=["Together","Wave","Opposite","Alternate","Ping-pong","Split","Common"];
+const LAYNOTES=[
+ "Both halves show exactly the same thing.",
+ "Half B runs the same effect a moment later, so colours and pulses seem to travel along the strip. With music it is a short echo.",
+ "Half A uses Colour 1, half B uses Colour 2 (opposite hues for rainbow/wander). Great with Static, Police and Fade.",
+ "The halves take turns. With music they swap on the beat, so the light jumps from one half to the other.",
+ "A smooth fade from A to B and back. With music it glides across on every beat.",
+ "Music: bass lights half A, treble lights half B. Other modes behave like Opposite.",
+ "One colour wheel for the whole strip. Both halves are always identical and Colour 1 / Colour 2 stay equal, so touching the wheel changes the entire strip."
+];
+const NOTES={4:"Fades between Colour 1 and Colour 2.",6:"Alternates Colour 1 and Colour 2.",3:"Flashes Colour 1.",2:"Breathes in Colour 1.",5:"Candle-like flicker in Colour 1.",8:"Uses the microphone on the controller.",9:"Streams phone audio levels to the LEDs."};
+const st={on:1,mode:1,r:255,g:0,b:120,r2:0,g2:120,b2:255,bright:200,speed:50,gain:50,style:0,layout:0};
+let target=1,dragging=false;
+
+/* ---------- Bluetooth ---------- */
+let dev=null,chr=null,connected=false,pending={},pumping=false,dropL=null;
+const NATIVE=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform());
+const BLE=NATIVE?Capacitor.Plugins.BluetoothLe:null;
+const hexOf=u=>[...u].map(b=>b.toString(16).padStart(2,'0')).join('');
+const bytesOf=h=>new Uint8Array((h.match(/../g)||[]).map(x=>parseInt(x,16)));
+const enc=new TextEncoder();
+function setConn(ok,msg){
+  connected=ok;
+  $('dot').className='dot'+(ok?' ok':'');
+  $('st').textContent=msg||(ok?'connected':'not connected');
+  $('conn').textContent=ok?'Disconnect':'Connect';
+  $('conn').classList.toggle('off',ok);
+  $('app').classList.toggle('dis',!ok);
+}
+function send(c){            // latest command per type wins, so sliders never lag
+  if(!connected)return;
+  pending[c[0]=='t'?c.slice(0,5):c[0]]=c;pump();
+}
+async function pump(){
+  if(pumping)return;pumping=true;
+  try{
+    while(connected){
+      const k=Object.keys(pending)[0];if(!k)break;
+      const c=pending[k];delete pending[k];
+      const data=enc.encode(c);
+      if(chr.writeValueWithoutResponse)await chr.writeValueWithoutResponse(data);
+      else await chr.writeValue(data);
+    }
+  }catch(e){ /* a dropped packet is fine */ }
+  pumping=false;
+}
+async function connect(){
+  try{
+    $('st').textContent='scanning…';
+    if(NATIVE){
+      await BLE.initialize();
+      const d=await BLE.requestDevice({namePrefix:'RGB',optionalServices:[SVC]});
+      dev={deviceId:d.deviceId,name:d.name};
+      if(dropL)await dropL.remove();
+      dropL=await BLE.addListener('disconnected|'+dev.deviceId,onDrop);
+    }else{
+      dev=await navigator.bluetooth.requestDevice({filters:[{services:[SVC]},{name:'RGB-Controller'}],optionalServices:[SVC]});
+      dev.addEventListener('gattserverdisconnected',onDrop);
+    }
+    await open();
+  }catch(e){
+    setConn(false,e.name==='NotFoundError'?'no device selected':'failed: '+e.message);
+  }
+}
+async function open(){
+  $('st').textContent='connecting…';
+  if(NATIVE){
+    await BLE.connect({deviceId:dev.deviceId,timeout:10000});
+    const id=dev.deviceId;
+    chr={
+      writeValueWithoutResponse:v=>BLE.writeWithoutResponse({deviceId:id,service:SVC,characteristic:CHR,value:hexOf(v)}),
+      readValue:async()=>bytesOf((await BLE.read({deviceId:id,service:SVC,characteristic:CHR})).value)
+    };
+  }else{
+    const srv=await dev.gatt.connect();
+    const svc=await srv.getPrimaryService(SVC);
+    chr=await svc.getCharacteristic(CHR);
+  }
+  pending={};
+  try{const v=await chr.readValue();Object.assign(st,JSON.parse(new TextDecoder().decode(v)));}catch(e){}
+  setConn(true,'connected to '+(dev.name||'controller'));
+  paint();
+}
+function onDrop(){
+  if(NATIVE&&!connected)return;
+  setConn(false,'connection lost, reconnecting…');
+  let tries=0;
+  const t=setInterval(async()=>{
+    tries++;
+    try{await open();clearInterval(t);}catch(e){if(tries>=5){clearInterval(t);setConn(false,'disconnected');}}
+  },2000);
+}
+$('conn').onclick=()=>{
+  if(connected){try{if(NATIVE){connected=false;BLE.disconnect({deviceId:dev.deviceId});}else{dev.removeEventListener('gattserverdisconnected',onDrop);dev.gatt.disconnect();}}catch(e){}setConn(false);}
+  else connect();
+};
+(function check(){
+  if(NATIVE)return;
+  const w=$('warn');
+  if(!window.isSecureContext){w.classList.remove('hide');w.innerHTML='<b>This page must be opened over HTTPS</b> (or from a local file in Chrome) for Bluetooth to work. See the README for easy hosting.';}
+  else if(!navigator.bluetooth){w.classList.remove('hide');w.innerHTML='<b>This browser has no Web Bluetooth.</b> Use <b>Chrome on Android</b> (or desktop Chrome/Edge). On iPhone, install the free <b>Bluefy</b> browser app.';}
+})();
+
+/* ---------- colour wheel ---------- */
+const cv=$('wheel'),ctx=cv.getContext('2d');
+let R=0,dpr=1,base=null,lastSent=0,timer=null;
+function throttled(c){
+  const now=Date.now();clearTimeout(timer);
+  if(now-lastSent>50){lastSent=now;send(c);}
+  else timer=setTimeout(()=>{lastSent=Date.now();send(c);},50);
+}
+function hsv2rgb(h,s,v){
+  const c=v*s,x=c*(1-Math.abs((h/60)%2-1)),m=v-c;let r,g,b;
+  if(h<60)[r,g,b]=[c,x,0];else if(h<120)[r,g,b]=[x,c,0];else if(h<180)[r,g,b]=[0,c,x];
+  else if(h<240)[r,g,b]=[0,x,c];else if(h<300)[r,g,b]=[x,0,c];else[r,g,b]=[c,0,x];
+  return[Math.round((r+m)*255),Math.round((g+m)*255),Math.round((b+m)*255)];
+}
+function rgb2hs(r,g,b){
+  const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;let h=0;
+  if(d){if(mx==r)h=60*(((g-b)/d)%6);else if(mx==g)h=60*((b-r)/d+2);else h=60*((r-g)/d+4);}
+  if(h<0)h+=360;return[h,mx?d/mx:0];
+}
+function drawWheel(){
+  dpr=window.devicePixelRatio||1;
+  const sz=Math.round(cv.getBoundingClientRect().width*dpr);
+  if(!sz)return;
+  cv.width=cv.height=sz;R=sz/2;
+  const img=ctx.createImageData(sz,sz),d=img.data;
+  for(let y=0;y<sz;y++)for(let x=0;x<sz;x++){
+    const dx=x-R+.5,dy=y-R+.5,dist=Math.hypot(dx,dy),i=(y*sz+x)*4;
+    if(dist<=R){
+      const h=(Math.atan2(dy,dx)*180/Math.PI+360)%360,[r,g,b]=hsv2rgb(h,Math.min(dist/(R-1),1),1);
+      d[i]=r;d[i+1]=g;d[i+2]=b;d[i+3]=dist>R-1.5?Math.max(0,(R-dist)/1.5)*255:255;
+    }
+  }
+  ctx.putImageData(img,0,0);
+  base=ctx.getImageData(0,0,sz,sz);
+  marker();
+}
+function marker(){
+  if(!base)return;
+  ctx.putImageData(base,0,0);
+  const c=cur(),[h,s]=rgb2hs(c[0],c[1],c[2]),a=h*Math.PI/180;
+  const x=R+Math.cos(a)*s*(R-2),y=R+Math.sin(a)*s*(R-2),rad=9*dpr;
+  ctx.beginPath();ctx.arc(x,y,rad,0,7);ctx.fillStyle=`rgb(${c})`;ctx.fill();
+  ctx.lineWidth=2.5*dpr;ctx.strokeStyle='#fff';ctx.stroke();
+  ctx.lineWidth=1;ctx.strokeStyle='rgba(0,0,0,.45)';ctx.beginPath();ctx.arc(x,y,rad+2*dpr,0,7);ctx.stroke();
+}
+function cur(){return target==1?[st.r,st.g,st.b]:[st.r2,st.g2,st.b2];}
+function pick(e){
+  const rc=cv.getBoundingClientRect(),px=(e.clientX-rc.left)/rc.width*cv.width,py=(e.clientY-rc.top)/rc.height*cv.height;
+  const dx=px-R,dy=py-R,dist=Math.hypot(dx,dy);
+  const h=(Math.atan2(dy,dx)*180/Math.PI+360)%360,s=Math.min(dist/(R-2),1);
+  const [r,g,b]=hsv2rgb(h,s,1);setColor(r,g,b);
+}
+function setColor(r,g,b){
+  if(target==1){st.r=r;st.g=g;st.b=b;throttled(`c,${r},${g},${b}`);}
+  else{st.r2=r;st.g2=g;st.b2=b;throttled(`d,${r},${g},${b}`);}
+  paint();
+}
+cv.addEventListener('pointerdown',e=>{dragging=true;cv.setPointerCapture(e.pointerId);pick(e);});
+cv.addEventListener('pointermove',e=>{if(dragging)pick(e);});
+cv.addEventListener('pointerup',()=>{dragging=false;});
+cv.addEventListener('pointercancel',()=>{dragging=false;});
+
+/* ---------- UI ---------- */
+function hex(c){return'#'+c.map(v=>v.toString(16).padStart(2,'0')).join('').toUpperCase();}
+function paint(){
+  const common=st.layout==6;
+  if(common){
+    st.r2=st.r;st.g2=st.g;st.b2=st.b;
+    if(target==2){target=1;$('t1').classList.add('act');$('t2').classList.remove('act');}
+  }
+  $('t2').classList.toggle('hide',common);
+  $('t1').childNodes[1].textContent=common?'Whole strip':'Colour 1';
+  const c=cur(),c1=[st.r,st.g,st.b],c2=[st.r2,st.g2,st.b2];
+  document.documentElement.style.setProperty('--c',`rgb(${st.on?c1:[80,80,80]})`);
+  $('i1').style.background=`rgb(${c1})`;$('i2').style.background=`rgb(${c2})`;
+  $('hex').textContent=hex(c);$('rgbt').textContent=c.join(', ');
+  $('pwr').className='pwr'+(st.on?' on':'');
+  $('bright').value=st.bright;$('brightO').textContent=Math.round(st.bright/2.55)+'%';
+  $('speed').value=st.speed;$('speedO').textContent=st.speed;
+  $('gain').value=st.gain;$('gainO').textContent=st.gain;
+  document.querySelectorAll('.mode').forEach((m,i)=>m.classList.toggle('act',i==st.mode));
+  document.querySelectorAll('#styles .chip').forEach((m,i)=>m.classList.toggle('act',i==st.style));
+  document.querySelectorAll('#layouts .chip').forEach((m,i)=>m.classList.toggle('act',i==st.layout));
+  $('layNote').textContent=LAYNOTES[st.layout]||'';
+  const audio=st.mode>=8;
+  $('audioCard').classList.toggle('hide',!audio);
+  $('phoneBox').classList.toggle('hide',st.mode!=9);
+  $('audioTitle').textContent=st.mode==8?'Mic music reaction':'Phone media reaction';
+  $('speedRow').classList.toggle('hide',audio||st.mode==0);
+  $('modeNote').textContent=NOTES[st.mode]||'';
+  marker();
+}
+$('modes').innerHTML=MODES.map((m,i)=>`<button class="mode" data-i="${i}"><span>${m[0]}</span>${m[1]}</button>`).join('');
+$('styles').innerHTML=STYLES.map((s,i)=>`<button class="chip" data-i="${i}">${s}</button>`).join('');
+$('modes').onclick=e=>{const b=e.target.closest('.mode');if(!b)return;st.mode=+b.dataset.i;send('m,'+st.mode);paint();};
+$('layouts').innerHTML=LAYOUTS.map((s,i)=>`<button class="chip" data-i="${i}">${s}</button>`).join('');
+$('layouts').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.layout=+b.dataset.i;send('z,'+st.layout);paint();};
+$('styles').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.style=+b.dataset.i;send('y,'+st.style);paint();};
+$('t1').onclick=()=>{target=1;$('t1').classList.add('act');$('t2').classList.remove('act');paint();};
+$('t2').onclick=()=>{target=2;$('t2').classList.add('act');$('t1').classList.remove('act');paint();};
+$('pwr').onclick=()=>{st.on=st.on?0:1;send('o,'+st.on);paint();};
+$('bright').oninput=e=>{st.bright=+e.target.value;throttled('b,'+st.bright);paint();};
+$('speed').oninput=e=>{st.speed=+e.target.value;throttled('s,'+st.speed);paint();};
+$('gain').oninput=e=>{st.gain=+e.target.value;throttled('g,'+st.gain);paint();};
+
+/* favourite swatches (stored on this phone) */
+let fav;try{fav=JSON.parse(localStorage.getItem('fav')||'null')||["#ff0078","#ff7a00","#ffe600","#00e676","#00d4ff","#7a5cff","#ffffff"];}catch(e){fav=["#ff0078","#00d4ff","#ffffff"];}
+function drawSw(){$('sw').innerHTML=fav.map((h,i)=>`<button style="background:${h}" data-i="${i}" title="tap to apply, long-press to delete"></button>`).join('')+'<button class="add" id="add">＋</button>';}
+function h2c(h){return[1,3,5].map(i=>parseInt(h.substr(i,2),16));}
+function saveFav(){try{localStorage.setItem('fav',JSON.stringify(fav));}catch(e){}}
+let lp=null,longDone=false;
+$('sw').addEventListener('pointerdown',e=>{const b=e.target.closest('button');longDone=false;if(!b||b.dataset.i==null)return;lp=setTimeout(()=>{longDone=true;fav.splice(+b.dataset.i,1);saveFav();drawSw();},700);});
+$('sw').addEventListener('pointerup',()=>clearTimeout(lp));
+$('sw').addEventListener('pointerleave',()=>clearTimeout(lp));
+$('sw').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||longDone)return;
+  if(b.id=='add'){fav.push(hex(cur()).toLowerCase());saveFav();drawSw();return;}
+  if(b.dataset.i!=null){const c=h2c(fav[+b.dataset.i]);setColor(c[0],c[1],c[2]);}
+});
+drawSw();
+
+/* ---------- phone audio analyser ---------- */
+let actx,an,fbuf,micStream,micSrc,elSrc,atimer,peak=[.12,.12,.12],wl;
+const aud=$('aud');
+function note(t){$('aNote').textContent=t;}
+function ensureCtx(){
+  if(!actx){actx=new(window.AudioContext||window.webkitAudioContext)();an=actx.createAnalyser();an.fftSize=1024;an.smoothingTimeConstant=.35;fbuf=new Uint8Array(an.frequencyBinCount);}
+  if(actx.state=='suspended')actx.resume();
+}
+async function begin(msg){
+  if(st.mode!=9){st.mode=9;send('m,9');paint();}
+  clearInterval(atimer);atimer=setInterval(tick,50);
+  try{wl=await navigator.wakeLock.request('screen');}catch(e){}
+  note(msg);
+}
+$('bMic').onclick=async()=>{
+  try{
+    ensureCtx();
+    micStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+    if(elSrc){elSrc.disconnect();aud.pause();}
+    micSrc=actx.createMediaStreamSource(micStream);micSrc.connect(an);
+    aud.style.display='none';
+    begin('Listening through the phone mic. Play music nearby.');
+  }catch(e){note('Microphone permission was denied or is unavailable. Allow the mic for this site, or use "Play song file".');}
+};
+$('bSys').onclick=async()=>{
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getDisplayMedia){
+    note('This browser cannot capture other apps\' audio (Android Chrome limitation). Use "Play song file(s)" (analysed exactly), or open this page in desktop Chrome/Edge to follow any tab or system audio.');return;}
+  try{
+    ensureCtx();
+    const ds=await navigator.mediaDevices.getDisplayMedia({video:true,audio:true});
+    if(!ds.getAudioTracks().length){ds.getTracks().forEach(t=>t.stop());note('No audio was shared. In the picker choose a tab or screen and tick "Share audio".');return;}
+    if(micSrc){micSrc.disconnect();micStream.getTracks().forEach(t=>t.stop());}
+    if(elSrc){elSrc.disconnect();aud.pause();}
+    micStream=ds;micSrc=actx.createMediaStreamSource(new MediaStream(ds.getAudioTracks()));micSrc.connect(an);
+    ds.getAudioTracks()[0].onended=()=>note('Sharing stopped.');
+    aud.style.display='none';
+    begin('Following the audio you shared. Play anything in that tab or on this device.');
+  }catch(e){note('Capture was cancelled or blocked.');}
+};
+$('file').onchange=e=>{
+  const fl=[...e.target.files];if(!fl.length)return;let qi=0;const f=fl[0];
+  ensureCtx();
+  if(micSrc){micSrc.disconnect();micStream.getTracks().forEach(t=>t.stop());micSrc=null;}
+  aud.src=URL.createObjectURL(f);aud.style.display='block';
+  if(!elSrc)elSrc=actx.createMediaElementSource(aud);
+  elSrc.disconnect();elSrc.connect(an);elSrc.connect(actx.destination);
+  aud.play();
+  aud.onended=()=>{if(++qi<fl.length){aud.src=URL.createObjectURL(fl[qi]);aud.play();note('Analysing "'+fl[qi].name+'" ('+(qi+1)+'/'+fl.length+')');}};
+  begin('Analysing "'+f.name+'" directly, so the lights follow the track exactly.');
+};
+$('bStop').onclick=()=>{
+  clearInterval(atimer);aud.pause();
+  if(micSrc){micSrc.disconnect();micStream.getTracks().forEach(t=>t.stop());micSrc=null;}
+  if(wl){try{wl.release();}catch(e){}}
+  send('a,0,0,0');setBars(0,0,0);note('Stopped.');
+};
+function setBars(b,m,t){document.querySelectorAll('#meter div').forEach((d,i)=>d.style.height=Math.max(4,[b,m,t][i]*100)+'%');}
+function tick(){
+  if(!an)return;
+  an.getByteFrequencyData(fbuf);
+  const hz=actx.sampleRate/an.fftSize,idx=f=>Math.max(1,Math.round(f/hz));
+  const edges=[idx(40),idx(250),idx(2500),idx(12000)];
+  const out=[0,0,0];
+  for(let k=0;k<3;k++){
+    let s=0,n=0;for(let i=edges[k];i<edges[k+1];i++){s+=fbuf[i];n++;}
+    const v=n?s/n/255:0;
+    peak[k]=Math.max(v,peak[k]*.997,.1);
+    out[k]=Math.pow(Math.min(1,v/peak[k]),2);
+  }
+  setBars(...out);
+  send(`a,${Math.round(out[0]*255)},${Math.round(out[1]*255)},${Math.round(out[2]*255)}`);
+}
+
+/* ---------- trim (match the two halves) ---------- */
+const TRIMN=['Red','Green','Blue'];
+let trim=null;try{trim=JSON.parse(localStorage.getItem('trim')||'null');}catch(e){}
+if(!trim||trim.length!=2)trim=[[255,255,255],[255,255,255]];
+function saveTrim(){try{localStorage.setItem('trim',JSON.stringify(trim));}catch(e){}}
+function drawTrim(){
+  $('trims').innerHTML=[0,1].map(z=>`<div class="zl">Half ${z?'B':'A'}</div>`+
+    [0,1,2].map(c=>`<div class="row"><label>${TRIMN[c]}</label><input type="range" min="0" max="255" value="${trim[z][c]}" data-z="${z}" data-c="${c}"><output>${trim[z][c]}</output></div>`).join('')).join('');
+}
+$('trims').addEventListener('input',e=>{
+  const el=e.target;if(el.dataset.z==null)return;
+  const z=+el.dataset.z,c=+el.dataset.c,v=+el.value;
+  trim[z][c]=v;el.nextElementSibling.textContent=v;saveTrim();
+  throttled(`t,${z},${c},${v}`);
+});
+$('trimReset').onclick=()=>{
+  trim=[[255,255,255],[255,255,255]];saveTrim();drawTrim();
+  for(let z=0;z<2;z++)for(let c=0;c<3;c++)send(`t,${z},${c},255`);
+};
+drawTrim();
+
+/* ---------- ask for microphone permission as soon as the page opens ---------- */
+async function bgInit(){          // app mode: keep running with screen locked
+  const BM=Capacitor.Plugins.BackgroundMode;
+  try{
+    await BM.requestNotificationsPermission();
+    const pm=await BM.requestMicrophonePermission();
+    await BM.enable({title:'RGB Controller',text:'Running in background',
+      allowMicrophoneInBackground:!!(pm&&pm.microphone==='granted'),disableWebViewOptimization:true,resume:true});
+    BM.requestDisableBatteryOptimizations().catch(()=>{});
+  }catch(e){}
+}
+async function askMic(){
+  if(NATIVE){await bgInit();return;}
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)return;
+  try{
+    const s=await navigator.mediaDevices.getUserMedia({audio:true});
+    s.getTracks().forEach(t=>t.stop());          // permission is now granted; release the mic
+  }catch(e){
+    let state='prompt';
+    try{state=(await navigator.permissions.query({name:'microphone'})).state;}catch(_){}
+    if(state==='denied'||e.name==='NotAllowedError'&&state!=='prompt'){
+      const w=$('warn');w.classList.remove('hide');
+      w.innerHTML+=(w.innerHTML?'<br>':'')+'<b>Microphone is blocked.</b> Allow it in the browser\'s site settings to use Mic Music.';
+    }else{
+      // browser wanted a tap first: ask again on the first touch/click
+      window.addEventListener('pointerdown',askMic,{once:true});
+    }
+  }
+}
+askMic();
+
+/* ---------- init ---------- */
+window.addEventListener('resize',drawWheel);
+drawWheel();paint();
+if(NATIVE){$('bSys').classList.add('hide');$('bMic').classList.add('pri');
+  $('aNote').textContent='Tap Mic once. It keeps working with the screen locked (see the notification).';}
+</script></body></html>

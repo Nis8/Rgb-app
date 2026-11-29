@@ -1,0 +1,12 @@
+{
+  "name": "rgb-controller",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@anuradev/capacitor-background-mode": "8.1.0",
+    "@capacitor-community/bluetooth-le": "8.4.0",
+    "@capacitor/android": "8.6.3",
+    "@capacitor/cli": "8.6.3",
+    "@capacitor/core": "8.6.3"
+  }
+}
